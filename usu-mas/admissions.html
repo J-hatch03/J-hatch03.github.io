@@ -12,6 +12,7 @@
     />
     <link rel="stylesheet" href="magic.css" />
     <link rel="icon" href="images/favicon.svg" />
+    <script src="magic.js" defer></script>
   </head>
   <body>
     <header>
@@ -82,7 +83,7 @@
             follow up with program details, upcoming information session dates,
             and answers to any questions you have.
           </p>
-          <form action="https://httpbin.org/post" method="post" target="_blank">
+          <form id="info-form" action="https://httpbin.org/post" method="post" target="_blank">
             <div class="field">
               <label for="full-name">Full name</label>
               <input type="text" id="full-name" name="full-name" required />
@@ -138,6 +139,9 @@
               <textarea id="questions" name="questions" rows="5" placeholder="Ask us anything about the program, admissions, or campus life."></textarea>
             </div>
             <button type="submit">Send My Request</button>
+            <p id="form-message" class="form-message" aria-live="polite" hidden>
+              
+            </p>
           </form>
         </div>
 

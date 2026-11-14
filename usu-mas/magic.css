@@ -88,11 +88,11 @@ nav a:hover {
 }
 
 nav a:active {
-  background-color: #4494DA;
+  background-color: #2a6fb0;
   color: #FFFFFF;
 }
 
-nav a:focus {
+a:focus {
   outline: 3px solid #4494DA;
   outline-offset: 2px;
 }
@@ -145,7 +145,7 @@ footer {
   position: absolute;
   top: 1.25em;
   right: 1.5em;
-  background-color: #4494DA;
+  background-color: #2a6fb0;
   color: #FFFFFF;
   font-size: .7em;
   font-weight: bold;
@@ -298,10 +298,19 @@ button {
 }
 
 button:hover {
-  background-color: #4494DA;
+  background-color: #2a6fb0;
 }
 
 button:focus {
   outline: 3px solid #4494DA;
   outline-offset: 2px;
+}
+
+.form-message {
+  background-color: #F3F7FD;
+  border: 1px solid #DCE6F5;
+  border-radius: 8px;
+  padding: 1em 1.25em;
+  margin: 0;
+  color: #0F2439;
 }
