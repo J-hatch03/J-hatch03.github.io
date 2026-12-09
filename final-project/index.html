@@ -1,11 +1,141 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <link rel="icon" href="images/logo-icon.jpeg" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Final Project Home</title>
-</head>
-<body>
-    <h1>This is where my final project will live</h1>
-</body>
+    <meta
+      name="description"
+      content="Financial coaching for 20-40 year olds who want out of debt and on a path to financial freedom."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap">
+        <a class="logo" href="index.html">
+          <img src="images/logo-icon.jpeg" alt="" width="44" height="44" />SGI
+          <b>Financial Coaching</b></a
+        >
+        <button id="menu" aria-expanded="false" aria-controls="nav">
+          Menu
+        </button>
+        <nav id="nav" aria-label="Main">
+          <a href="index.html" aria-current="page">Home</a>
+          <a href="debt-budgeting.html">Get Out of Debt</a>
+          <a href="savings-investing.html">Save &amp; Invest</a>
+          <a href="services.html">Coaching &amp; Contact</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <div class="hero">
+        <div class="wrap">
+          <h1>Putting you in the driver's seat to finincial success.</h1>
+          <p class="lead">
+            If the bills keep winning, I'll help you take control. One-on-one
+            coaching for people in their 20s and 30s who are ready to get out of
+            debt and build real freedom.
+          </p>
+          <div class="btns">
+            <a class="btn" href="services.html">Book a free intro call</a
+            ><a class="btn o" href="debt-budgeting.html"
+              >Start with the basics</a
+            >
+          </div>
+          <div
+            class="stairs"
+            role="img"
+            aria-label="Seven steps from starter emergency fund to giving"
+          >
+            <div style="--i: 0"><b>1</b>$1,000 starter fund</div>
+            <div style="--i: 1"><b>2</b>Pay off all debt</div>
+            <div style="--i: 2"><b>3</b>3-6 months saved</div>
+            <div style="--i: 3"><b>4</b>Invest 15%</div>
+            <div style="--i: 4"><b>5</b>College fund</div>
+            <div style="--i: 5"><b>6</b>Pay off home</div>
+            <div style="--i: 6"><b>7</b>Build wealth &amp; give</div>
+          </div>
+        </div>
+      </div>
+      <section>
+        <div class="wrap split">
+          <div>
+            <h2>Sound familiar?</h2>
+            <p>
+              Paychecks vanish before the next one lands. A credit card balance
+              keeps growing. Student loans, a car payment, and rent leave
+              nothing to save, and talking about it feels embarrassing.
+            </p>
+            <p>
+              You're far from alone, and it is fixable. Most people just need a
+              clear order of steps and someone in their corner.
+            </p>
+          </div>
+          <p class="quote">
+            Debt is not a character flaw. It's a math problem with a behavior
+            solution.
+          </p>
+        </div>
+      </section>
+      <section class="alt">
+        <div class="wrap">
+          <h2>How we work together</h2>
+          <div class="grid">
+            <div class="card">
+              <h3>See where you stand</h3>
+              <p>
+                We list every debt, every bill, and every dollar. No judgment,
+                just facts.
+              </p>
+            </div>
+            <div class="card">
+              <h3>Build a zero-based budget</h3>
+              <p>
+                Give every dollar a job before the month starts, so you stop
+                wondering where it went.
+              </p>
+            </div>
+            <div class="card">
+              <h3>Knock out debt</h3>
+              <p>
+                Use the debt snowball: smallest balance first, so you get wins
+                that keep you going.
+              </p>
+            </div>
+            <div class="card">
+              <h3>Save, then invest</h3>
+              <p>
+                Build your emergency fund, then start investing for retirement
+                with confidence.
+              </p>
+            </div>
+          </div>
+          <p style="margin-top: 30px">
+            <a class="btn" href="services.html">See coaching options</a>
+          </p>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <p>
+          <strong>SGI Financial Coaching</strong> &middot; Rochelle Hatch,
+          Financial Coach &middot; rochelle@rochellehatchcoaching.com
+        </p>
+        <p>
+          Coaching is educational and not legal, tax, or investment advice.
+          Principles are inspired by Dave Ramsey's Baby Steps; this site is not
+          affiliated with Ramsey Solutions.
+        </p>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
 </html>

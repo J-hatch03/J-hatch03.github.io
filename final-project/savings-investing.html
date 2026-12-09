@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <link rel="icon" href="images/logo-icon.jpeg" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Savings and Investing | SGI Financial Coaching</title>
+    <meta
+      name="description"
+      content="Build an emergency fund and start investing for the long term."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap">
+        <a class="logo" href="index.html">
+          <img src="images/logo-icon.jpeg" alt="" width="44" height="44" />SGI
+          <b>Financial Coaching</b></a>
+        <button id="menu" aria-expanded="false" aria-controls="nav">
+          Menu
+        </button>
+        <nav id="nav" aria-label="Main">
+          <a href="index.html">Home</a
+          ><a href="debt-budgeting.html">Get Out of Debt</a
+          ><a href="savings-investing.html" aria-current="page"
+            >Save &amp; Invest</a
+          ><a href="services.html">Coaching &amp; Contact</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <div class="page">
+        <div class="wrap">
+          <h1>Save it, then grow it</h1>
+          <p class="lead">
+            Once the debt is gone, your income finally works for you. Here is
+            the order that keeps you safe.
+          </p>
+        </div>
+      </div>
+      <section>
+        <div class="wrap">
+          <h2>Your savings ladder</h2>
+          <div class="grid">
+            <div class="card">
+              <h3>Starter fund: $1,000</h3>
+              <p>
+                Your buffer against small emergencies while you pay off debt.
+              </p>
+            </div>
+            <div class="card">
+              <h3>Full emergency fund</h3>
+              <p>
+                Three to six months of expenses in a savings account, after debt
+                is paid off.
+              </p>
+            </div>
+            <div class="card">
+              <h3>Retirement: 15%</h3>
+              <p>
+                Invest 15% of your gross income. Take any employer match first,
+                then use Roth or traditional accounts.
+              </p>
+            </div>
+            <div class="card">
+              <h3>Big goals</h3>
+              <p>
+                Kids' college, a home down payment, and giving, funded in cash
+                on purpose.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="alt">
+        <div class="wrap split">
+          <div>
+            <h2>Time is your best asset</h2>
+            <p>
+              Starting in your 20s or 30s gives compounding decades to work.
+              Even modest monthly amounts can grow into something substantial.
+            </p>
+            <p>
+              Many investors favor diversified, low-cost mutual funds or index
+              funds held for the long haul. Returns are never guaranteed, so
+              test a conservative rate as well as an optimistic one.
+            </p>
+          </div>
+          <form
+            class="tool"
+            id="invest"
+            aria-label="Investment growth calculator"
+          >
+            <h3>Growth estimator</h3>
+            <label for="mo">Monthly investment ($)</label
+            ><input id="mo" type="number" min="0" value="300" />
+            <label for="yrs">Years</label
+            ><input id="yrs" type="number" min="1" max="50" value="30" />
+            <label for="ret">Assumed yearly return (%)</label
+            ><input
+              id="ret"
+              type="number"
+              min="0"
+              max="20"
+              step=".5"
+              value="7"
+            />
+            <div id="invOut" aria-live="polite"></div>
+          </form>
+        </div>
+      </section>
+      <section>
+        <div class="wrap">
+          <h2>Not sure where to start?</h2>
+          <p class="lead" style="margin-bottom: 22px">
+            I'll help you set priorities and take the first step. I don't sell
+            investments; I teach you how to make confident decisions.
+          </p>
+          <a class="btn" href="services.html">Book a free intro call</a>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <p>
+          <strong>SGI Financial Coaching</strong> &middot; Rochelle Hatch, Financial Coach &middot; rochelle@rochellehatchcoaching.com
+        </p>
+        <p>
+          Coaching is educational and not legal, tax, or investment advice.
+          Principles are inspired by Dave Ramsey's Baby Steps; this site is not
+          affiliated with Ramsey Solutions.
+        </p>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <link rel="icon" href="images/logo-icon.jpeg" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Get Out of Debt and Budgeting Basics | SGI Financial Coaching</title>
+    <meta
+      name="description"
+      content="Learn the debt snowball and zero-based budgeting, with free calculators."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap">
+        <a class="logo" href="index.html">
+          <img src="images/logo-icon.jpeg" alt="" width="44" height="44" />SGI
+          <b>Financial Coaching</b></a
+        >
+        <button id="menu" aria-expanded="false" aria-controls="nav">
+          Menu
+        </button>
+        <nav id="nav" aria-label="Main">
+          <a href="index.html">Home</a
+          ><a href="debt-budgeting.html" aria-current="page">Get Out of Debt</a
+          ><a href="savings-investing.html">Save &amp; Invest</a
+          ><a href="services.html">Coaching &amp; Contact</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <div class="page">
+        <div class="wrap">
+          <h1>Get out of debt</h1>
+          <p class="lead">
+            Two habits do most of the work: telling every dollar where to go,
+            and paying debts off smallest to largest.
+          </p>
+        </div>
+      </div>
+      <section>
+        <div class="wrap split">
+          <div>
+            <h2>Budgeting basics</h2>
+            <p>
+              A zero-based budget means income minus planned spending equals
+              zero. Every dollar gets a job: bills, food, debt payments,
+              savings. It isn't about restriction. It's about deciding before
+              the month starts.
+            </p>
+            <ol class="steps" style="margin-top: 22px">
+              <li>List your take-home income for the month.</li>
+              <li>
+                Cover the four walls first: food, utilities, shelter,
+                transportation.
+              </li>
+              <li>Add minimum debt payments and other must-pays.</li>
+              <li>Assign the rest to savings and your extra debt payment.</li>
+              <li>Adjust until you hit zero, then track as you go.</li>
+            </ol>
+          </div>
+          <form
+            class="tool"
+            id="zero"
+            aria-label="Zero-based budget calculator"
+          >
+            <h3>Zero-based budget check</h3>
+            <p class="tag">Enter monthly amounts.</p>
+            <label for="inc">Take-home income</label
+            ><input id="inc" type="number" min="0" value="4000" />
+            <label for="b1">Housing and utilities</label
+            ><input class="a" id="b1" type="number" min="0" value="1500" />
+            <label for="b2">Food and transportation</label
+            ><input class="a" id="b2" type="number" min="0" value="800" />
+            <label for="b3">Minimum debt payments</label
+            ><input class="a" id="b3" type="number" min="0" value="550" />
+            <label for="b4">Everything else</label
+            ><input class="a" id="b4" type="number" min="0" value="500" />
+            <div id="zeroOut" aria-live="polite"></div>
+          </form>
+        </div>
+      </section>
+      <section class="alt">
+        <div class="wrap split">
+          <div>
+            <h2>The debt snowball</h2>
+            <p>
+              List your debts from smallest balance to largest, ignoring
+              interest rates. Pay the minimum on all of them, and throw every
+              extra dollar at the smallest. When it's gone, roll that payment
+              into the next one. The wins build momentum, and momentum is what
+              keeps people going.
+            </p>
+            <p>
+              Before you start, save a $1,000 starter emergency fund so one flat
+              tire doesn't send you back to the credit card.
+            </p>
+          </div>
+          <form class="tool" id="snowball">
+            <h3>Snowball estimator</h3>
+            <p class="tag">Estimate assumes about 18% interest on all debts.</p>
+            <div id="debts" style="margin-top: 12px"></div>
+            <button
+              type="button"
+              id="addDebt"
+              class="btn"
+              style="background: var(--mist); padding: 8px 18px"
+            >
+              + Add debt
+            </button>
+            <label for="extra">Extra per month toward debt</label
+            ><input id="extra" type="number" min="0" value="300" />
+            <p style="margin-top: 16px">
+              <button class="btn" style="background: var(--g); color: #fff">
+                Show my payoff plan
+              </button>
+            </p>
+            <div id="snowOut" aria-live="polite"></div>
+          </form>
+        </div>
+      </section>
+      <section>
+        <div class="wrap">
+          <h2>Need help building your plan?</h2>
+          <p class="lead" style="margin-bottom: 22px">
+            Doing it alone is hard. I'll help you build the budget and keep you
+            accountable.
+          </p>
+          <a class="btn" href="services.html">Talk to a coach</a>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <p>
+          <strong>SGI Financial Coaching</strong> &middot; Rochelle Hatch,
+          Financial Coach &middot; rochelle@rochellehatchcoaching.com
+        </p>
+        <p>
+          Coaching is educational and not legal, tax, or investment advice.
+          Principles are inspired by Dave Ramsey's Baby Steps; this site is not
+          affiliated with Ramsey Solutions.
+        </p>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
